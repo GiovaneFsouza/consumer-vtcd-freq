@@ -1,0 +1,83 @@
+{
+  "rabbitmq": {
+    "host": "localhost",
+    "port": 5552,
+    "user": "guest",
+    "password": "guest",
+    "stream": "stream_gen"
+  },
+
+  "postgresql": {
+    "host": "localhost",
+    "port": 5432,
+    "database": "bded_db",
+    "user": "bded",
+    "password": "changeme"
+  },
+
+  "output": {
+    "bded_dir": "bded",
+    "enable_csv": true,
+    "enable_postgresql": false,
+    "debug_pmu": "",
+    "enable_vtcd": true,
+    "enable_frequency": true
+  },
+
+  "status": {
+    "enabled": true,
+    "interval_minutes": 5
+  },
+
+  "detectors": {
+    "vtcd": {
+      "timeout_ms": 60000,
+      "bands": {
+        "default": { "lower_pu": 0.90, "upper_pu": 1.10 },
+        "kv500":   { "lower_pu": 0.945, "upper_pu": 1.155 }
+      }
+    },
+    "frequency": {
+      "ema_alpha":       0.095,
+      "entry_low_hz":    59.8,
+      "entry_high_hz":   60.2,
+      "exit_low_hz":     59.9,
+      "exit_high_hz":    60.1,
+      "min_duration_ms": 100,
+      "timeout_ms":      60000
+    }
+  },
+
+  "pmus": [
+    {
+      "id": "PMU_01",
+      "active": true,
+      "label": "Exemplo PMU 01 - 230 kV",
+      "kv_ll": 230.0,
+      "latitude": -15.7801,
+      "longitude": -47.9292,
+      "bindings": {
+        "A":    "SIGLA_PMU01:LT_P1_FV_A_VA_230.MAG",
+        "B":    "SIGLA_PMU01:LT_P1_FV_B_VB_230.MAG",
+        "C":    "SIGLA_PMU01:LT_P1_FV_C_VC_230.MAG",
+        "FLAG": "SIGLA_PMU01:FLAG",
+        "FREQ": "SIGLA_PMU01:FREQ"
+      }
+    },
+    {
+      "id": "PMU_02",
+      "active": true,
+      "label": "Exemplo PMU 02 - 0.38 kV",
+      "kv_ll": 0.380,
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "bindings": {
+        "A":    "SIGLA_PMU02:VA1_V1_+SV_V1.MAG",
+        "B":    "SIGLA_PMU02:VB1_V1_+SV_V1.MAG",
+        "C":    "SIGLA_PMU02:VC1_V1_+SV_V1.MAG",
+        "FLAG": "SIGLA_PMU02:FLAG",
+        "FREQ": "SIGLA_PMU02:FREQ"
+      }
+    }
+  ]
+}

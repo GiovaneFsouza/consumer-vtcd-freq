@@ -1,0 +1,22 @@
+# Build artifacts
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+*.cobertura.xml
+
+# Real secrets / local-only data - never commit
+src/ConsumerVtcdFreq/config.json
+src/examples/MinimalStreamConsumer/config.json
+
+# Runtime output (event data, lag logs)
+**/bded/
+**/lag_*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,23 @@
+{
+  "rabbitmq": {
+    "host":     "localhost",
+    "port":     5552,
+    "user":     "guest",
+    "password": "guest",
+    "stream":   "stream_gen"
+  },
+  "pmus": [
+    {
+      "id":       "PMU_01",
+      "active":   true,
+      "label":    "Exemplo PMU 01",
+      "kv_ll":    138.0,
+      "bindings": {
+        "A":    "SIGLA.PMU01.VA",
+        "B":    "SIGLA.PMU01.VB",
+        "C":    "SIGLA.PMU01.VC",
+        "FLAG": "SIGLA.PMU01.FLAG"
+      }
+    }
+  ]
+}

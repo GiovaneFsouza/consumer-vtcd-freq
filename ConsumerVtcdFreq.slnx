@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConsumerVtcdFreq/ConsumerVtcdFreq.csproj" />
+    <Project Path="src/StreamProcessing.Core/StreamProcessing.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/examples/">
+    <Project Path="src/examples/MinimalStreamConsumer/MinimalStreamConsumer.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/ConsumerVtcdFreq.Tests/ConsumerVtcdFreq.Tests.csproj" />
+  </Folder>
+</Solution>
