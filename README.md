@@ -1,10 +1,10 @@
 # Consumer VTCD + FREQ
 
-Real-time power-quality event detector for electrical grid PMU (Phasor Measurement
-Unit) data. It consumes voltage/frequency measurements from a RabbitMQ Stream,
-detects short-duration voltage variations ("VTCD" — *Variação de Tensão de Curta
-Duração*) and frequency deviation events following the Brazilian grid code (ONS
-Módulo 8), classifies them, and records the results to CSV and/or PostgreSQL.
+Real-time event detector for electrical grid PMU (Phasor Measurement Unit) data.
+It consumes voltage/frequency measurements from a RabbitMQ Stream, detects
+short-duration voltage variations ("VTCD" — *Variação de Tensão de Curta
+Duração*) and frequency deviation events, classifies them, and records the
+results to CSV and/or PostgreSQL.
 
 Built in C# / .NET 10.
 
